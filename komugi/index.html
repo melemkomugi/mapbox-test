@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>ハザードマップ風アプリ</title>
+
+  <!-- Mapbox -->
+  <script src="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js"></script>
+  <link href="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css" rel="stylesheet" />
+
+  <style>
+    body { margin: 0; }
+    #map { width: 100%; height: 100vh; }
+    .control {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: white;
+      padding: 10px;
+      z-index: 1;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="control">
+    <button id="btn">現在地を取得</button>
+  </div>
+
+  <div id="map"></div>
+
+  <!-- 自分のJavaScript -->
+  <script src="clock.js" defer></script>
+</body>
+</html>
+
+
